@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lifted-hair-co-demo.up.railway.app/sitemap.xml

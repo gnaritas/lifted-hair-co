@@ -1,0 +1,8 @@
+{
+  "name": "lifted-hair-co-site",
+  "version": "1.0.0",
+  "description": "Lifted Hair Co. — Benton Harbor MI (t_d3c80a60) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

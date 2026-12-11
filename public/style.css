@@ -1,0 +1,73 @@
+/* Lifted Hair Co. — template v2, 2026-12-11. Forest green + brass + warm cream, barber-pole pinstripe. */
+:root{--ink:#1c1913;--ink2:#3a352c;--paper:#f8f3e7;--paper2:#efe7d3;--green:#1e4d38;--green2:#163a2a;--brass:#c2913a;--brass2:#a3762a;--card:#fffcf3;--line:#d8cdb2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.02rem;line-height:1.6}
+h1,h2,h3,.footbrand{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;letter-spacing:.01em}
+h1{line-height:1.12;font-size:2.7rem}
+h2{font-size:1.7rem;margin-bottom:14px}
+h3{font-size:1.18rem;margin-bottom:8px}
+p{margin-bottom:10px}
+a{color:var(--green)}
+a:hover{color:var(--brass2)}
+img,svg{max-width:100%}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{background:var(--green);border-bottom:3px solid var(--brass);position:relative}
+.topwrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{color:#fff;text-decoration:none;font-family:Georgia,serif;font-weight:700;font-size:1.25rem;display:flex;align-items:center;gap:10px;letter-spacing:.02em}
+.lift{display:inline-block;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:14px solid var(--brass)}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:#f2ead6;text-decoration:none;padding:6px 10px;border-radius:4px;font-size:.95rem}
+.nav a:hover{background:var(--green2);color:#fff}
+.nav a.on{border-bottom:2px solid var(--brass);color:#fff}
+.hero{background:linear-gradient(180deg,var(--paper) 0%,var(--paper2) 100%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 34px,rgba(30,77,56,.05) 34px 37px,transparent 37px 40px,rgba(194,145,58,.06) 40px 43px)}
+.herogrid{display:grid;grid-template-columns:1.35fr .65fr;gap:26px;align-items:center;padding-top:54px;padding-bottom:48px;position:relative}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--brass2);font-weight:700;margin-bottom:12px}
+.lede{font-size:1.12rem;color:var(--ink2);max-width:56ch}
+.ctas{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:11px 20px;border-radius:5px;font-weight:600;border:2px solid var(--green)}
+.btn:hover{background:var(--green2);color:#fff}
+.btn-ghost{background:transparent;color:var(--green)}
+.btn-ghost:hover{background:var(--green);color:#fff}
+.chairart{display:flex;justify-content:center}
+.chair{width:min(240px,60vw);height:auto}
+.strip{background:var(--green2);color:#f2ead6;border-bottom:3px solid var(--brass)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding-top:18px;padding-bottom:18px;text-align:center}
+.stats b{display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--brass)}
+.stats span{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.sect{padding:44px 0}
+.sect-alt{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brass);border-radius:6px;padding:18px}
+.card p{color:var(--ink2);font-size:.97rem}
+.more{font-weight:700;text-decoration:none}
+.split{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:start}
+.quote{border-left:4px solid var(--brass);background:var(--card);padding:14px 18px;margin:16px 0;border-radius:0 6px 6px 0}
+.quote p{font-family:Georgia,serif;font-style:italic;font-size:1.06rem;margin-bottom:6px}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--ink2)}
+.note{color:var(--ink2);font-size:.95rem}
+.hoursline{font-weight:600}
+.mapbox{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card)}
+.mapbox iframe{display:block;width:100%;height:340px;border:0}
+.cform{display:grid;gap:6px;max-width:460px}
+.cform label{font-weight:700;font-size:.88rem;margin-top:8px}
+.cform input,.cform textarea{border:1px solid var(--line);border-radius:5px;padding:10px;font:inherit;background:#fff}
+.cform .btn{margin-top:14px;justify-self:start;cursor:pointer}
+.foot{background:var(--green2);color:#e9e0c8;border-top:4px solid var(--brass);padding:34px 0 18px;margin-top:10px}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;padding-bottom:18px}
+.foot a{color:#f2ead6}
+.footbrand{font-size:1.25rem;font-weight:700;color:#fff;margin-bottom:6px}
+.foothead{text-transform:uppercase;letter-spacing:.12em;font-size:.74rem;color:var(--brass);font-weight:700;margin-bottom:6px}
+.copy{border-top:1px solid rgba(242,234,214,.2);padding-top:14px;font-size:.82rem}
+@media (max-width:840px){
+  .herogrid{grid-template-columns:1fr;padding-top:36px}
+  .chairart{display:none}
+  .cards3{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:4px}
+  .footgrid{grid-template-columns:1fr}
+  h1{font-size:2.1rem}
+}
